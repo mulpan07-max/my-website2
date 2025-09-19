@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"> 
+  <title> Assignment #2. CSS Styling (Colors, Fonts,
+Layout) </title> 
+  <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+  <div class="header"> <h1> My Website </h1> </div>
+  <div class="navbar">
+    <a href="task1.html"> <b>TASK 1 </b> </a>
+    <a  href="task2.html"> <b>TASK 2</b> </a>
+    <a class = "active" href="task3.html"> <b> TASK 3 </b></a>
+    <a href="task4.html"> <b>TASK 4 </b></a>
+  </div>
+
+  <!-- Заголовок таблицы (с ID) -->
+  <h1 id="table-heading">Student Grades</h1>
+
+  <!-- Таблица -->
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Subject</th>
+        <th>Grade</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Choso</td>
+        <td>Math</td>
+        <td>A</td>
+      </tr>
+      <tr class="highlight-row">
+        <td>Gojo</td>
+        <td>Physics</td>
+        <td>A+</td>
+      </tr>
+      <tr>
+        <td>Geto</td>
+        <td>Chemistry</td>
+        <td>B</td>
+      </tr>
+      <tr>
+        <td>Itadori</td>
+        <td>Biology</td>
+        <td>A-</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- Заголовок формы -->
+   
+  <h2>Feedback Form</h2>
+
+  <!-- Форма -->
+  <form class="feedback-form">
+    <div>
+      <label for="name">Name:</label><br>
+      <input type="text" id="name" name="name" required>
+    </div>
+
+    <div>
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" required>
+    </div>
+
+    <div>
+      <label for="role">Role:</label><br>
+      <select id="role" name="role">
+        <option value="">Select Role</option>
+        <option value="student">Student</option>
+        <option value="teacher">Teacher</option>
+        <option value="other">Other</option>
+      </select>
+    </div>
+
+    <div>
+      <label>Would you recommend us?</label><br>
+      <input type="radio" id="yes" name="recommend" value="yes" required>
+      <label for="yes">Yes</label>
+      <input type="radio" id="no" name="recommend" value="no">
+      <label for="no">No</label>
+    </div>
+
+    <div>
+      <label for="comments">Comments:</label><br>
+      <textarea id="comments" name="comments" rows="4" placeholder="Tell us what you think..."></textarea>
+    </div>
+
+    <button type="submit" id="submit-btn">Submit Feedback</button>
+  </form>
+
+   <div class="footer">
+    <p>© 2025 My Website | All rights reserved</p>
+  </div>
+
+</body>
+</html>
